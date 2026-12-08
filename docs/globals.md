@@ -1,8 +1,8 @@
-[**Journalism Extras v1.0.15**](index.md)
+[**Journalism Extras v1.0.16**](index.md)
 
 ***
 
-# Journalism Extras v1.0.15
+# Journalism Extras v1.0.16
 
 Filesystem, encoding, timing, and ID utilities for journalism projects.
 
